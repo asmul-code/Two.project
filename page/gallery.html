@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Editorial — STILL IN LOVE.</title>
+  <meta name="description" content="Galeri editorial berformat masonry dengan filter kategori dan lightbox interaktif untuk dokumentasi visual Still In Love.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__title">STILL IN LOVE<span>.</span></span>
+        <span class="brand__sub">Arsip Karakter · Umamusume</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Navigasi utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Tentang</a></li>
+          <li><a class="site-nav__link" href="specifications.html">Spesifikasi</a></li>
+          <li><a class="site-nav__link" href="history.html">Sejarah Nyata</a></li>
+          <li><a class="site-nav__link" href="relationship.html">Relasi</a></li>
+          <li><a class="site-nav__link" href="gallery.html" aria-current="page">Galeri</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="container">
+        <div class="page-header__top">
+          <span class="mono-label mono-label--accent">Halaman 05 · Kurasi Visual</span>
+          <span class="badge badge--lore">Tata Letak Masonry · Lightbox</span>
+        </div>
+        <h1 class="page-title">Galeri &amp; Studi Detail</h1>
+        <p class="page-header__desc">
+          Kumpulan plat visual dan studi detail kostum dari foto referensi resmi Still In Love, dilengkapi penyaring
+          kategori serta penampil <em>lightbox</em> layar penuh dengan navigasi papan ketik.
+        </p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <h2 id="gallery-heading" class="skip-link">Koleksi Plat Galeri</h2>
+
+        <div class="gallery-toolbar">
+          <div class="filter-group" role="group" aria-label="Saring kategori galeri">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Semua</button>
+            <button class="filter-btn" type="button" data-filter="referensi" aria-pressed="false">Referensi</button>
+            <button class="filter-btn" type="button" data-filter="studi" aria-pressed="false">Studi Detail</button>
+            <button class="filter-btn" type="button" data-filter="tipografi" aria-pressed="false">Arsip Tipografi</button>
+          </div>
+
+          <p class="gallery-status" id="gallery-status" aria-live="polite">
+            Menampilkan 6 dari 6 plat arsip
+          </p>
+        </div>
+
+        <div class="masonry-grid" id="masonry-grid">
+          <!-- Plat 01: Full Reference -->
+          <article class="gallery-item" data-category="referensi" data-type="image" data-title="Plat 01 — Potret Referensi Utama" data-category-label="Referensi" data-caption="Potret penuh Still In Love dalam balutan busana merah-putih khasnya: kerudung bertepi merah, penutup telinga biru berikat pita, dan gestur kedua tangan membentuk hati.">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--tall">
+                <img
+                  src="../assets/images/still-in-love-reference.jpeg"
+                  alt="Potret referensi penuh karakter Still In Love dalam busana merah dan putih"
+                  width="736"
+                  height="745"
+                  loading="eager"
+                >
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Potret Referensi Utama</span>
+                <span class="gallery-item__cat">Referensi</span>
+              </div>
+              <p class="gallery-item__desc">Identitas visual resmi dengan kostum balap merah-putih dan gestur hati.</p>
+            </button>
+          </article>
+
+          <!-- Plat 02: Studi Detail Kerudung & Pita -->
+          <article class="gallery-item" data-category="studi" data-type="image" data-crop-class="crop-veil" data-title="Plat 02 — Studi Kerudung &amp; Penutup Telinga" data-category-label="Studi Detail" data-caption="Pembesaran detail pada kerudung putih bergelombang dengan garis tepi merah geometris serta penutup telinga biru yang diikat pita merah beraksen emas.">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--square">
+                <img
+                  class="crop-veil"
+                  src="../assets/images/still-in-love-reference.jpeg"
+                  alt="Detail studi kerudung putih bertepi merah dan pita pada penutup telinga biru Still In Love"
+                  width="736"
+                  height="745"
+                  loading="lazy"
+                >
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Kerudung &amp; Pita Telinga</span>
+                <span class="gallery-item__cat">Studi Detail</span>
+              </div>
+              <p class="gallery-item__desc">Aksen renda kerudung putih dengan jahitan merah dan pita berlis emas.</p>
+            </button>
+          </article>
+
+          <!-- Plat 03: Arsip Tipografi — Triple Tiara -->
+          <article class="gallery-item" data-category="tipografi" data-type="typo" data-title="Plat 03 — Monograf Triple Tiara 2003" data-category-label="Arsip Tipografi" data-caption="Lembar tipografi editorial yang merangkum tiga kemenangan bersejarah Still in Love pada musim 2003: Oka Shō, Yūshun Himba, dan Shūka Shō.">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--wide">
+                <div class="typo-plate typo-plate--crimson">
+                  <div class="typo-plate__head">
+                    <span>ARSIP 2003</span>
+                    <span>JRA G1</span>
+                  </div>
+                  <div class="typo-plate__display">
+                    Oka Shō.<br>
+                    Yūshun Himba.<br>
+                    <em>Shūka Shō.</em>
+                  </div>
+                  <div class="typo-plate__head">
+                    <span>HIDEAKI MIYUKI</span>
+                    <span>TRIPLE TIARA</span>
+                  </div>
+                </div>
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Monograf Triple Tiara</span>
+                <span class="gallery-item__cat">Arsip Tipografi</span>
+              </div>
+              <p class="gallery-item__desc">Catatan grafis tiga mahkota betina Jepang tahun 2003.</p>
+            </button>
+          </article>
+
+          <!-- Plat 04: Studi Detail Tatapan & Helaian Putih -->
+          <article class="gallery-item" data-category="studi" data-type="image" data-crop-class="crop-gaze" data-title="Plat 04 — Studi Tatapan &amp; Helaian Putih" data-category-label="Studi Detail" data-caption="Pembesaran area wajah yang menampilkan helaian rambut putih di tengah poni serta mata merah menyala dengan cincin gelap melingkari pupilnya.">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--tall">
+                <img
+                  class="crop-gaze"
+                  src="../assets/images/still-in-love-reference.jpeg"
+                  alt="Detail studi mata merah terang dan helaian poni putih Still In Love"
+                  width="736"
+                  height="745"
+                  loading="lazy"
+                >
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Tatapan &amp; Helaian Putih</span>
+                <span class="gallery-item__cat">Studi Detail</span>
+              </div>
+              <p class="gallery-item__desc">Penanda visual poni putih yang merujuk pada tanda wajah kuda aslinya.</p>
+            </button>
+          </article>
+
+          <!-- Plat 05: Studi Detail Sarung Tangan & Gestur -->
+          <article class="gallery-item" data-category="studi" data-type="image" data-crop-class="crop-heart" data-title="Plat 05 — Sulaman Sarung Tangan &amp; Gestur" data-category-label="Studi Detail" data-caption="Detail pola sulaman garis merah pada sarung tangan putih sepanjang siku dan perhiasan kerah emas saat membentuk simbol hati.">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--square">
+                <img
+                  class="crop-heart"
+                  src="../assets/images/still-in-love-reference.jpeg"
+                  alt="Detail studi sarung tangan putih berbordir merah dan gestur tangan membentuk hati"
+                  width="736"
+                  height="745"
+                  loading="lazy"
+                >
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Sulaman &amp; Gestur Hati</span>
+                <span class="gallery-item__cat">Studi Detail</span>
+              </div>
+              <p class="gallery-item__desc">Motif bordir merah pada sarung tangan putih dan aksen kerah emas.</p>
+            </button>
+          </article>
+
+          <!-- Plat 06: Arsip Tipografi — Palet Kostum -->
+          <article class="gallery-item" data-category="tipografi" data-type="typo" data-title="Plat 06 — Spektrum Warna Editorial" data-category-label="Arsip Tipografi" data-caption="Referensi palet warna arsip yang memadukan kertas hangat (#F5F1EB), tinta arang (#292725), merah pita Still In Love (#A83C40), dan mawar redup (#B58C86).">
+            <button class="gallery-item__trigger" type="button">
+              <div class="gallery-item__media gallery-item__media--wide">
+                <div class="typo-plate">
+                  <div class="typo-plate__head">
+                    <span>PALET IDENTITAS</span>
+                    <span>STILL IN LOVE.</span>
+                  </div>
+                  <div class="typo-plate__display" style="font-size: 1.55rem;">
+                    “A story worth <em>remembering</em>.”
+                  </div>
+                  <div class="swatch-bar" aria-hidden="true">
+                    <div class="swatch-chip" style="background: #F5F1EB;"></div>
+                    <div class="swatch-chip" style="background: #FCFAF7;"></div>
+                    <div class="swatch-chip" style="background: #A83C40;"></div>
+                    <div class="swatch-chip" style="background: #292725;"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="gallery-item__footer">
+                <span class="gallery-item__title">Palet Warna Editorial</span>
+                <span class="gallery-item__cat">Arsip Tipografi</span>
+              </div>
+              <p class="gallery-item__desc">Harmoni warna perkamen, putih, dan merah aksen busana.</p>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__dialog">
+      <div class="lightbox__top">
+        <span class="mono-label mono-label--accent" id="lightbox-category">Referensi</span>
+        <button class="lightbox__close" type="button" id="lightbox-close" aria-label="Tutup pratinjau galeri">
+          Tutup &times;
+        </button>
+      </div>
+
+      <div class="lightbox__stage" id="lightbox-stage"></div>
+
+      <div class="lightbox__meta">
+        <div>
+          <h2 class="lightbox__title" id="lightbox-title">Judul Plat</h2>
+          <p class="lightbox__caption" id="lightbox-caption"></p>
+        </div>
+
+        <div class="lightbox__nav">
+          <button class="lightbox__nav-btn" type="button" id="lightbox-prev" aria-label="Plat sebelumnya">&larr; Seb</button>
+          <button class="lightbox__nav-btn" type="button" id="lightbox-next" aria-label="Plat berikutnya">Ber &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2 class="site-footer__title">STILL IN LOVE.</h2>
+          <p class="site-footer__quote">“A story worth remembering.”</p>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); max-width: 44ch;">
+            Proyek arsip dokumentasi buatan penggemar yang memisahkan secara tegas antara fakta sejarah kuda pacu
+            Thoroughbred di dunia nyata dan adaptasi karakter resmi dalam <em>Umamusume: Pretty Derby</em>.
+          </p>
+        </div>
+
+        <div>
+          <span class="mono-label">Indeks Halaman</span>
+          <ul class="site-footer__list">
+            <li><a href="../index.html">01 — Tentang</a></li>
+            <li><a href="specifications.html">02 — Spesifikasi</a></li>
+            <li><a href="history.html">03 — Sejarah Nyata</a></li>
+            <li><a href="relationship.html">04 — Relasi</a></li>
+            <li><a href="gallery.html">05 — Galeri</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="mono-label">Navigasi Lanjutan</span>
+          <ul class="site-footer__list">
+            <li><a href="../index.html">Kembali ke Tentang &rarr;</a></li>
+            <li><a href="specifications.html">Buka Spesifikasi &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>ARSIP DOKUMENTASI STILL IN LOVE · HALAMAN 05: GALERI</span>
+        <a href="#main-content">Kembali ke atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javaa/main.js" defer></script>
+  <script src="../javaa/gallery.js" defer></script>
+</body>
+</html>

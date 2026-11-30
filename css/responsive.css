@@ -1,0 +1,133 @@
+/* ==========================================================================
+   STILL IN LOVE. — Responsive Breakpoints & Reduced Motion
+   ========================================================================== */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .hero__grid,
+  .split-grid,
+  .history-preview,
+  .spec-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .split-grid__aside {
+    position: static;
+  }
+
+  .ledger-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-gallery__item--offset {
+    margin-top: 0;
+  }
+
+  .aptitude-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .relationship-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .masonry-grid {
+    column-count: 2;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile (<= 720px) */
+@media (max-width: 720px) {
+  .site-header__inner {
+    min-height: 64px;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    position: fixed;
+    inset: 65px 0 auto 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 1.5rem var(--gutter) 2rem;
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .site-nav__link {
+    font-size: 0.85rem;
+    padding-block: 0.4rem;
+  }
+
+  .two-col-prose,
+  .dossier-notes,
+  .ledger-grid,
+  .home-gallery,
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .relation-entry {
+    grid-template-columns: 1fr;
+  }
+
+  .monogram-plate {
+    max-width: 180px;
+  }
+
+  .spec-ledger__row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .masonry-grid {
+    column-count: 1;
+  }
+
+  .lightbox__meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .plate:hover .plate__frame img {
+    transform: none !important;
+  }
+}
